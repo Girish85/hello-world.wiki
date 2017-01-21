@@ -1,1 +1,1 @@
-![pics](C:\Users\usgir\Desktop\Girish\samantha\samantha_hd_2033-other.jpg)
+![pics](C:\Users\usgir\Desktop\Girish\samantha\samantha_hd_2033-other.gif)
