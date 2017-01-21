@@ -1,1 +1,1 @@
-![](C:\Users\usgir\Desktop\Girish\samantha)
+![pics](C:\Users\usgir\Desktop\Girish\samantha)
